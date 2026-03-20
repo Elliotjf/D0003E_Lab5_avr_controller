@@ -1,0 +1,773 @@
+Archive member included to satisfy reference by file (symbol)
+
+e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_divmodhi4.o)
+                              display.o (__divmodhi4)
+e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_exit.o)
+                              E:/AVRTest/7.0/Packs/atmel/ATmega_DFP/1.7.374/gcc/dev/atmega169p/avr5/crtatmega169p.o (exit)
+e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_tablejump2.o)
+                              lcd_common.o (__tablejump2__)
+e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_copy_data.o)
+                              lcd_common.o (__do_copy_data)
+e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_clear_bss.o)
+                              main.o (__do_clear_bss)
+e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodhi4.o)
+                              e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_divmodhi4.o) (__udivmodhi4)
+e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(setjmp.o)
+                              TinyTimber.o (setjmp)
+
+Allocating common symbols
+Common symbol       size              file
+
+otable              0x24              TinyTimber.o
+threads             0x74              TinyTimber.o
+mtable              0x24              TinyTimber.o
+thread0             0x1d              TinyTimber.o
+messages            0xf0              TinyTimber.o
+stacks              0x180             TinyTimber.o
+
+Discarded input sections
+
+ .data          0x00000000        0x0 E:/AVRTest/7.0/Packs/atmel/ATmega_DFP/1.7.374/gcc/dev/atmega169p/avr5/crtatmega169p.o
+ .bss           0x00000000        0x0 E:/AVRTest/7.0/Packs/atmel/ATmega_DFP/1.7.374/gcc/dev/atmega169p/avr5/crtatmega169p.o
+ .text          0x00000000        0x0 bridge_controller.o
+ .data          0x00000000        0x0 bridge_controller.o
+ .bss           0x00000000        0x0 bridge_controller.o
+ .text          0x00000000        0x0 display.o
+ .data          0x00000000        0x0 display.o
+ .bss           0x00000000        0x0 display.o
+ .text          0x00000000        0x0 lcd_common.o
+ .data          0x00000000        0x0 lcd_common.o
+ .bss           0x00000000        0x0 lcd_common.o
+ .text.lcd_clear_all
+                0x00000000       0x42 lcd_common.o
+ .text.lcd_set_bit
+                0x00000000       0x4a lcd_common.o
+ .text.lcd_toggle_bit
+                0x00000000       0x26 lcd_common.o
+ .text          0x00000000        0x0 main.o
+ .data          0x00000000        0x0 main.o
+ .bss           0x00000000        0x0 main.o
+ .text          0x00000000        0x0 serial.o
+ .data          0x00000000        0x0 serial.o
+ .bss           0x00000000        0x0 serial.o
+ .text          0x00000000        0x0 TinyTimber.o
+ .data          0x00000000        0x0 TinyTimber.o
+ .bss           0x00000000        0x0 TinyTimber.o
+ .text.remove   0x00000000       0x4a TinyTimber.o
+ .text.ABORT    0x00000000       0x8c TinyTimber.o
+ .text.T_RESET  0x00000000       0x3a TinyTimber.o
+ .text.T_SAMPLE
+                0x00000000       0x54 TinyTimber.o
+ .text.CURRENT_OFFSET
+                0x00000000       0xae TinyTimber.o
+ .text          0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_divmodhi4.o)
+ .data          0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_divmodhi4.o)
+ .bss           0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_divmodhi4.o)
+ .text.libgcc.mul
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_divmodhi4.o)
+ .text.libgcc   0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_divmodhi4.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_divmodhi4.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_divmodhi4.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_divmodhi4.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_divmodhi4.o)
+ .text          0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_exit.o)
+ .data          0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_exit.o)
+ .bss           0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.mul
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.div
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc   0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_exit.o)
+ .text          0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_tablejump2.o)
+ .data          0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_tablejump2.o)
+ .bss           0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_tablejump2.o)
+ .text.libgcc.mul
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_tablejump2.o)
+ .text.libgcc.div
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_tablejump2.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_tablejump2.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_tablejump2.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_tablejump2.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_tablejump2.o)
+ .text          0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_copy_data.o)
+ .data          0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_copy_data.o)
+ .bss           0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.mul
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.div
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc   0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_copy_data.o)
+ .text          0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_clear_bss.o)
+ .data          0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_clear_bss.o)
+ .bss           0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc.mul
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc.div
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc   0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_clear_bss.o)
+ .text          0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodhi4.o)
+ .data          0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodhi4.o)
+ .bss           0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodhi4.o)
+ .text.libgcc.mul
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodhi4.o)
+ .text.libgcc   0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodhi4.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodhi4.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodhi4.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodhi4.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodhi4.o)
+ .text          0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(setjmp.o)
+ .data          0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(setjmp.o)
+ .bss           0x00000000        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(setjmp.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+text             0x00000000         0x00004000         xr
+data             0x00800100         0x00000400         rw !x
+eeprom           0x00810000         0x00000200         rw !x
+fuse             0x00820000         0x00000003         rw !x
+lock             0x00830000         0x00000400         rw !x
+signature        0x00840000         0x00000400         rw !x
+user_signatures  0x00850000         0x00000400         rw !x
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+Address of section .data set to 0x800100
+LOAD E:/AVRTest/7.0/Packs/atmel/ATmega_DFP/1.7.374/gcc/dev/atmega169p/avr5/crtatmega169p.o
+LOAD bridge_controller.o
+LOAD display.o
+LOAD lcd_common.o
+LOAD main.o
+LOAD serial.o
+LOAD TinyTimber.o
+START GROUP
+LOAD e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a
+END GROUP
+START GROUP
+LOAD e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a
+LOAD e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a
+LOAD e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a
+LOAD E:/AVRTest/7.0/Packs/atmel/ATmega_DFP/1.7.374/gcc/dev/atmega169p/avr5\libatmega169p.a
+END GROUP
+                0x00000000                __TEXT_REGION_ORIGIN__ = DEFINED (__TEXT_REGION_ORIGIN__)?__TEXT_REGION_ORIGIN__:0x0
+                [0x00800100]                __DATA_REGION_ORIGIN__ = DEFINED (__DATA_REGION_ORIGIN__)?__DATA_REGION_ORIGIN__:0x800060
+                [0x00004000]                __TEXT_REGION_LENGTH__ = DEFINED (__TEXT_REGION_LENGTH__)?__TEXT_REGION_LENGTH__:0x20000
+                [0x00000400]                __DATA_REGION_LENGTH__ = DEFINED (__DATA_REGION_LENGTH__)?__DATA_REGION_LENGTH__:0xffa0
+                [0x00000200]                __EEPROM_REGION_LENGTH__ = DEFINED (__EEPROM_REGION_LENGTH__)?__EEPROM_REGION_LENGTH__:0x10000
+                [0x00000003]                __FUSE_REGION_LENGTH__ = DEFINED (__FUSE_REGION_LENGTH__)?__FUSE_REGION_LENGTH__:0x400
+                0x00000400                __LOCK_REGION_LENGTH__ = DEFINED (__LOCK_REGION_LENGTH__)?__LOCK_REGION_LENGTH__:0x400
+                0x00000400                __SIGNATURE_REGION_LENGTH__ = DEFINED (__SIGNATURE_REGION_LENGTH__)?__SIGNATURE_REGION_LENGTH__:0x400
+                0x00000400                __USER_SIGNATURE_REGION_LENGTH__ = DEFINED (__USER_SIGNATURE_REGION_LENGTH__)?__USER_SIGNATURE_REGION_LENGTH__:0x400
+
+.hash
+ *(.hash)
+
+.dynsym
+ *(.dynsym)
+
+.dynstr
+ *(.dynstr)
+
+.gnu.version
+ *(.gnu.version)
+
+.gnu.version_d
+ *(.gnu.version_d)
+
+.gnu.version_r
+ *(.gnu.version_r)
+
+.rel.init
+ *(.rel.init)
+
+.rela.init
+ *(.rela.init)
+
+.rel.text
+ *(.rel.text)
+ *(.rel.text.*)
+ *(.rel.gnu.linkonce.t*)
+
+.rela.text
+ *(.rela.text)
+ *(.rela.text.*)
+ *(.rela.gnu.linkonce.t*)
+
+.rel.fini
+ *(.rel.fini)
+
+.rela.fini
+ *(.rela.fini)
+
+.rel.rodata
+ *(.rel.rodata)
+ *(.rel.rodata.*)
+ *(.rel.gnu.linkonce.r*)
+
+.rela.rodata
+ *(.rela.rodata)
+ *(.rela.rodata.*)
+ *(.rela.gnu.linkonce.r*)
+
+.rel.data
+ *(.rel.data)
+ *(.rel.data.*)
+ *(.rel.gnu.linkonce.d*)
+
+.rela.data
+ *(.rela.data)
+ *(.rela.data.*)
+ *(.rela.gnu.linkonce.d*)
+
+.rel.ctors
+ *(.rel.ctors)
+
+.rela.ctors
+ *(.rela.ctors)
+
+.rel.dtors
+ *(.rel.dtors)
+
+.rela.dtors
+ *(.rela.dtors)
+
+.rel.got
+ *(.rel.got)
+
+.rela.got
+ *(.rela.got)
+
+.rel.bss
+ *(.rel.bss)
+
+.rela.bss
+ *(.rela.bss)
+
+.rel.plt
+ *(.rel.plt)
+
+.rela.plt
+ *(.rela.plt)
+
+.text           0x00000000     0x2032
+ *(.vectors)
+ .vectors       0x00000000       0x5c E:/AVRTest/7.0/Packs/atmel/ATmega_DFP/1.7.374/gcc/dev/atmega169p/avr5/crtatmega169p.o
+                0x00000000                __vector_default
+                0x00000000                __vectors
+ *(.vectors)
+ *(.progmem.gcc*)
+ .progmem.gcc_sw_table.lcd_reg_ptr
+                0x0000005c       0x26 lcd_common.o
+                0x00000082                . = ALIGN (0x2)
+                0x00000082                __trampolines_start = .
+ *(.trampolines)
+ .trampolines   0x00000082        0x0 linker stubs
+ *(.trampolines*)
+                0x00000082                __trampolines_end = .
+ *libprintf_flt.a:*(.progmem.data)
+ *libc.a:*(.progmem.data)
+ *(.progmem*)
+                0x00000082                . = ALIGN (0x2)
+ *(.jumptables)
+ *(.jumptables*)
+ *(.lowtext)
+ *(.lowtext*)
+                0x00000082                __ctors_start = .
+ *(.ctors)
+                0x00000082                __ctors_end = .
+                0x00000082                __dtors_start = .
+ *(.dtors)
+                0x00000082                __dtors_end = .
+ SORT(*)(.ctors)
+ SORT(*)(.dtors)
+ *(.init0)
+ .init0         0x00000082        0x0 E:/AVRTest/7.0/Packs/atmel/ATmega_DFP/1.7.374/gcc/dev/atmega169p/avr5/crtatmega169p.o
+                0x00000082                __init
+ *(.init0)
+ *(.init1)
+ *(.init1)
+ *(.init2)
+ .init2         0x00000082        0xc E:/AVRTest/7.0/Packs/atmel/ATmega_DFP/1.7.374/gcc/dev/atmega169p/avr5/crtatmega169p.o
+ *(.init2)
+ *(.init3)
+ *(.init3)
+ *(.init4)
+ .init4         0x0000008e       0x16 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_copy_data.o)
+                0x0000008e                __do_copy_data
+ .init4         0x000000a4       0x10 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_clear_bss.o)
+                0x000000a4                __do_clear_bss
+ *(.init4)
+ *(.init5)
+ *(.init5)
+ *(.init6)
+ *(.init6)
+ *(.init7)
+ *(.init7)
+ *(.init8)
+ *(.init8)
+ *(.init9)
+ .init9         0x000000b4        0x8 E:/AVRTest/7.0/Packs/atmel/ATmega_DFP/1.7.374/gcc/dev/atmega169p/avr5/crtatmega169p.o
+ *(.init9)
+ *(.text)
+ .text          0x000000bc        0x4 E:/AVRTest/7.0/Packs/atmel/ATmega_DFP/1.7.374/gcc/dev/atmega169p/avr5/crtatmega169p.o
+                0x000000bc                __vector_6
+                0x000000bc                __vector_8
+                0x000000bc                __bad_interrupt
+                0x000000c0                . = ALIGN (0x2)
+ *(.text.*)
+ .text.build_lamps
+                0x000000c0       0x1c bridge_controller.o
+ .text.choose_next_direction
+                0x000000dc       0x7c bridge_controller.o
+ .text.send_lamps
+                0x00000158        0xa bridge_controller.o
+ .text.update_display
+                0x00000162       0x14 bridge_controller.o
+ .text.car_leave
+                0x00000176       0x3a bridge_controller.o
+                0x00000176                car_leave
+ .text.init_bridge
+                0x000001b0       0x40 bridge_controller.o
+                0x000001b0                init_bridge
+ .text.handle_sensor
+                0x000001f0      0x158 bridge_controller.o
+                0x000001f0                handle_sensor
+ .text.write_two_digits
+                0x00000348       0x46 display.o
+ .text.display_init
+                0x0000038e        0x6 display.o
+                0x0000038e                display_init
+ .text.display_status
+                0x00000394       0x32 display.o
+                0x00000394                display_status
+ .text.lcd_reg_ptr
+                0x000003c6       0x78 lcd_common.o
+ .text.lcd_init
+                0x0000043e       0x1a lcd_common.o
+                0x0000043e                lcd_init
+ .text.lcd_write_scc
+                0x00000458      0x154 lcd_common.o
+                0x00000458                lcd_write_scc
+ .text.writeChar
+                0x000005ac       0x30 lcd_common.o
+                0x000005ac                writeChar
+ .text.uart_receive
+                0x000005dc       0x42 main.o
+                0x000005dc                uart_receive
+ .text.start    0x0000061e       0x2e main.o
+                0x0000061e                start
+ .text.main     0x0000064c       0x12 main.o
+                0x0000064c                main
+ .text.serial_init
+                0x0000065e       0x18 serial.o
+                0x0000065e                serial_init
+ .text.serial_send
+                0x00000676        0xe serial.o
+                0x00000676                serial_send
+ .text.initialize
+                0x00000684      0x13e TinyTimber.o
+ .text.dispatch
+                0x000007c2       0x40 TinyTimber.o
+ .text.enqueueByDeadline
+                0x00000802       0x62 TinyTimber.o
+                0x00000802                enqueueByDeadline
+ .text.enqueueByBaseline
+                0x00000864       0x62 TinyTimber.o
+                0x00000864                enqueueByBaseline
+ .text.dequeue  0x000008c6       0x2e TinyTimber.o
+                0x000008c6                dequeue
+ .text.insert   0x000008f4       0x14 TinyTimber.o
+                0x000008f4                insert
+ .text.push     0x00000908       0x14 TinyTimber.o
+                0x00000908                push
+ .text.pop      0x0000091c       0x14 TinyTimber.o
+                0x0000091c                pop
+ .text.schedule
+                0x00000930       0x68 TinyTimber.o
+ .text.__vector_1
+                0x00000998       0xde TinyTimber.o
+                0x00000998                __vector_1
+ .text.__vector_2
+                0x00000a76       0xde TinyTimber.o
+                0x00000a76                __vector_2
+ .text.__vector_3
+                0x00000b54       0xde TinyTimber.o
+                0x00000b54                __vector_3
+ .text.__vector_4
+                0x00000c32       0xde TinyTimber.o
+                0x00000c32                __vector_4
+ .text.__vector_5
+                0x00000d10       0xde TinyTimber.o
+                0x00000d10                __vector_5
+ .text.__vector_10
+                0x00000dee       0xde TinyTimber.o
+                0x00000dee                __vector_10
+ .text.__vector_11
+                0x00000ecc       0xde TinyTimber.o
+                0x00000ecc                __vector_11
+ .text.__vector_12
+                0x00000faa       0xde TinyTimber.o
+                0x00000faa                __vector_12
+ .text.__vector_13
+                0x00001088       0xde TinyTimber.o
+                0x00001088                __vector_13
+ .text.__vector_14
+                0x00001166       0xde TinyTimber.o
+                0x00001166                __vector_14
+ .text.__vector_15
+                0x00001244       0xde TinyTimber.o
+                0x00001244                __vector_15
+ .text.__vector_16
+                0x00001322       0xde TinyTimber.o
+                0x00001322                __vector_16
+ .text.__vector_17
+                0x00001400       0xde TinyTimber.o
+                0x00001400                __vector_17
+ .text.__vector_18
+                0x000014de       0xde TinyTimber.o
+                0x000014de                __vector_18
+ .text.__vector_19
+                0x000015bc       0xde TinyTimber.o
+                0x000015bc                __vector_19
+ .text.__vector_20
+                0x0000169a       0xde TinyTimber.o
+                0x0000169a                __vector_20
+ .text.__vector_21
+                0x00001778       0xde TinyTimber.o
+                0x00001778                __vector_21
+ .text.__vector_22
+                0x00001856       0xde TinyTimber.o
+                0x00001856                __vector_22
+ .text.idle     0x00001934        0xe TinyTimber.o
+ .text.__vector_9
+                0x00001942       0xa4 TinyTimber.o
+                0x00001942                __vector_9
+ .text.__vector_7
+                0x000019e6      0x140 TinyTimber.o
+                0x000019e6                __vector_7
+ .text.async    0x00001b26      0x212 TinyTimber.o
+                0x00001b26                async
+ .text.sync     0x00001d38      0x104 TinyTimber.o
+                0x00001d38                sync
+ .text.run      0x00001e3c       0xb0 TinyTimber.o
+ .text.install  0x00001eec       0x36 TinyTimber.o
+                0x00001eec                install
+ .text.tinytimber
+                0x00001f22       0x2e TinyTimber.o
+                0x00001f22                tinytimber
+ .text.libgcc.div
+                0x00001f50       0x28 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_divmodhi4.o)
+                0x00001f50                _div
+                0x00001f50                __divmodhi4
+ .text.libgcc   0x00001f78        0xc e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_tablejump2.o)
+                0x00001f78                __tablejump2__
+ .text.libgcc.div
+                0x00001f84       0x28 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodhi4.o)
+                0x00001f84                __udivmodhi4
+ .text.avr-libc
+                0x00001fac       0x82 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(setjmp.o)
+                0x00001fac                setjmp
+                0x00001fec                longjmp
+                0x0000202e                . = ALIGN (0x2)
+ *(.fini9)
+ .fini9         0x0000202e        0x0 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_exit.o)
+                0x0000202e                _exit
+                0x0000202e                exit
+ *(.fini9)
+ *(.fini8)
+ *(.fini8)
+ *(.fini7)
+ *(.fini7)
+ *(.fini6)
+ *(.fini6)
+ *(.fini5)
+ *(.fini5)
+ *(.fini4)
+ *(.fini4)
+ *(.fini3)
+ *(.fini3)
+ *(.fini2)
+ *(.fini2)
+ *(.fini1)
+ *(.fini1)
+ *(.fini0)
+ .fini0         0x0000202e        0x4 e:/avrtest/7.0/toolchain/avr8/avr8-gnu-toolchain/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_exit.o)
+ *(.fini0)
+                0x00002032                _etext = .
+
+.data           0x00800100       0x1c load address 0x00002032
+                0x00800100                PROVIDE (__data_start, .)
+ *(.data)
+ *(.data*)
+ .data.current  0x00800100        0x2 TinyTimber.o
+                0x00800100                current
+ .data.activeStack
+                0x00800102        0x2 TinyTimber.o
+                0x00800102                activeStack
+ .data.threadPool
+                0x00800104        0x2 TinyTimber.o
+                0x00800104                threadPool
+ .data.msgPool  0x00800106        0x2 TinyTimber.o
+                0x00800106                msgPool
+ *(.gnu.linkonce.d*)
+ *(.rodata)
+ *(.rodata*)
+ .rodata.digit_font
+                0x00800108       0x14 lcd_common.o
+ *(.gnu.linkonce.r*)
+                0x0080011c                . = ALIGN (0x2)
+                0x0080011c                _edata = .
+                0x0080011c                PROVIDE (__data_end, .)
+
+.bss            0x0080011c      0x367
+                0x0080011c                PROVIDE (__bss_start, .)
+ *(.bss)
+ *(.bss*)
+ .bss.controller
+                0x0080011c       0x14 main.o
+                0x0080011c                controller
+ .bss.overflows
+                0x00800130        0x2 TinyTimber.o
+                0x00800130                overflows
+ .bss.timestamp
+                0x00800132        0x4 TinyTimber.o
+                0x00800132                timestamp
+ .bss.timerQ    0x00800136        0x2 TinyTimber.o
+                0x00800136                timerQ
+ .bss.msgQ      0x00800138        0x2 TinyTimber.o
+                0x00800138                msgQ
+ *(COMMON)
+ COMMON         0x0080013a      0x349 TinyTimber.o
+                0x0080013a                otable
+                0x0080015e                threads
+                0x008001d2                mtable
+                0x008001f6                thread0
+                0x00800213                messages
+                0x00800303                stacks
+                0x00800483                PROVIDE (__bss_end, .)
+                0x00002032                __data_load_start = LOADADDR (.data)
+                0x0000204e                __data_load_end = (__data_load_start + SIZEOF (.data))
+
+.noinit         0x00800483        0x0
+                [!provide]                PROVIDE (__noinit_start, .)
+ *(.noinit*)
+                [!provide]                PROVIDE (__noinit_end, .)
+                0x00800483                _end = .
+                [!provide]                PROVIDE (__heap_start, .)
+
+.eeprom         0x00810000        0x0
+ *(.eeprom*)
+                0x00810000                __eeprom_end = .
+
+.fuse
+ *(.fuse)
+ *(.lfuse)
+ *(.hfuse)
+ *(.efuse)
+
+.lock
+ *(.lock*)
+
+.signature
+ *(.signature*)
+
+.user_signatures
+ *(.user_signatures*)
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x00000000       0x30
+ *(.comment)
+ .comment       0x00000000       0x30 bridge_controller.o
+                                 0x31 (size before relaxing)
+ .comment       0x00000030       0x31 display.o
+ .comment       0x00000030       0x31 lcd_common.o
+ .comment       0x00000030       0x31 main.o
+ .comment       0x00000030       0x31 serial.o
+ .comment       0x00000030       0x31 TinyTimber.o
+
+.note.gnu.avr.deviceinfo
+                0x00000000       0x40
+ .note.gnu.avr.deviceinfo
+                0x00000000       0x40 E:/AVRTest/7.0/Packs/atmel/ATmega_DFP/1.7.374/gcc/dev/atmega169p/avr5/crtatmega169p.o
+
+.note.gnu.build-id
+ *(.note.gnu.build-id)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x00000000      0x280
+ *(.debug_aranges)
+ .debug_aranges
+                0x00000000       0x50 bridge_controller.o
+ .debug_aranges
+                0x00000050       0x30 display.o
+ .debug_aranges
+                0x00000080       0x50 lcd_common.o
+ .debug_aranges
+                0x000000d0       0x30 main.o
+ .debug_aranges
+                0x00000100       0x28 serial.o
+ .debug_aranges
+                0x00000128      0x158 TinyTimber.o
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x00000000     0x271c
+ *(.debug_info .gnu.linkonce.wi.*)
+ .debug_info    0x00000000      0x7b6 E:/AVRTest/7.0/Packs/atmel/ATmega_DFP/1.7.374/gcc/dev/atmega169p/avr5/crtatmega169p.o
+ .debug_info    0x000007b6      0x497 bridge_controller.o
+ .debug_info    0x00000c4d      0x189 display.o
+ .debug_info    0x00000dd6      0x357 lcd_common.o
+ .debug_info    0x0000112d      0x3d0 main.o
+ .debug_info    0x000014fd       0xa7 serial.o
+ .debug_info    0x000015a4     0x1178 TinyTimber.o
+
+.debug_abbrev   0x00000000     0x1006
+ *(.debug_abbrev)
+ .debug_abbrev  0x00000000      0x74b E:/AVRTest/7.0/Packs/atmel/ATmega_DFP/1.7.374/gcc/dev/atmega169p/avr5/crtatmega169p.o
+ .debug_abbrev  0x0000074b      0x14f bridge_controller.o
+ .debug_abbrev  0x0000089a       0xcc display.o
+ .debug_abbrev  0x00000966      0x146 lcd_common.o
+ .debug_abbrev  0x00000aac      0x14a main.o
+ .debug_abbrev  0x00000bf6       0x78 serial.o
+ .debug_abbrev  0x00000c6e      0x398 TinyTimber.o
+
+.debug_line     0x00000000     0x16fd
+ *(.debug_line .debug_line.* .debug_line_end)
+ .debug_line    0x00000000      0x122 E:/AVRTest/7.0/Packs/atmel/ATmega_DFP/1.7.374/gcc/dev/atmega169p/avr5/crtatmega169p.o
+ .debug_line    0x00000122      0x309 bridge_controller.o
+ .debug_line    0x0000042b       0x96 display.o
+ .debug_line    0x000004c1      0x2da lcd_common.o
+ .debug_line    0x0000079b      0x11c main.o
+ .debug_line    0x000008b7       0xba serial.o
+ .debug_line    0x00000971      0xd8c TinyTimber.o
+
+.debug_frame    0x00000000      0xc88
+ *(.debug_frame)
+ .debug_frame   0x00000000       0xcc bridge_controller.o
+ .debug_frame   0x000000cc       0x68 display.o
+ .debug_frame   0x00000134       0xe0 lcd_common.o
+ .debug_frame   0x00000214       0x70 main.o
+ .debug_frame   0x00000284       0x34 serial.o
+ .debug_frame   0x000002b8      0x9d0 TinyTimber.o
+
+.debug_str      0x00000000      0x9e3
+ *(.debug_str)
+ .debug_str     0x00000000      0x2b3 E:/AVRTest/7.0/Packs/atmel/ATmega_DFP/1.7.374/gcc/dev/atmega169p/avr5/crtatmega169p.o
+ .debug_str     0x000002b3      0x25b bridge_controller.o
+                                0x295 (size before relaxing)
+ .debug_str     0x0000050e       0x46 display.o
+                                0x158 (size before relaxing)
+ .debug_str     0x00000554       0xa0 lcd_common.o
+                                0x20e (size before relaxing)
+ .debug_str     0x000005f4      0x14e main.o
+                                0x362 (size before relaxing)
+ .debug_str     0x00000742        0xe serial.o
+                                0x17b (size before relaxing)
+ .debug_str     0x00000750      0x293 TinyTimber.o
+                                0x55e (size before relaxing)
+
+.debug_loc      0x00000000     0x2994
+ *(.debug_loc)
+ .debug_loc     0x00000000      0x307 bridge_controller.o
+ .debug_loc     0x00000307      0x175 display.o
+ .debug_loc     0x0000047c      0x54f lcd_common.o
+ .debug_loc     0x000009cb      0x15d main.o
+ .debug_loc     0x00000b28     0x1e6c TinyTimber.o
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.debug_ranges   0x00000000      0x220
+ *(.debug_ranges)
+ .debug_ranges  0x00000000       0x40 bridge_controller.o
+ .debug_ranges  0x00000040       0x20 display.o
+ .debug_ranges  0x00000060       0x40 lcd_common.o
+ .debug_ranges  0x000000a0       0x20 main.o
+ .debug_ranges  0x000000c0       0x18 serial.o
+ .debug_ranges  0x000000d8      0x148 TinyTimber.o
+
+.debug_macro
+ *(.debug_macro)
+OUTPUT(lab5_controller.elf elf32-avr)
+LOAD linker stubs
